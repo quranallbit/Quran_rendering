@@ -1,0 +1,12 @@
+python-telegram-bot==22.3
+requests>=2.32.0
+Flask>=3.1.0
+gunicorn>=23.0.0
+manim==0.22.0
+mutagen>=1.47.0
+numpy==2.2.6
+Pillow==11.3.0
+google-api-python-client>=2.0.0
+google-auth>=2.0.0
+google-auth-oauthlib>=1.0.0
+pytest>=8.0.0
